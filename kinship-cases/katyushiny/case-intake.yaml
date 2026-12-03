@@ -1,0 +1,24 @@
+case_id: katyushiny
+created_at: 2026-12-03
+requested_output_language: ru
+research_question: Семейная история Катюшиных из Бородино и сайт с источниками
+subject_label: Катюшин Андрей Александрович
+scope:
+  geographic_scope: [Бородино, Выгоничи, Юрюзань, Новозыбков]
+  paid_sources_allowed: false
+  contact_with_people_or_archives_allowed: false
+user_authorization:
+  relation_to_subjects: Семья пользователя
+  living_person_consent_or_basis: Предоставленные пользователем семейные связи; веб-поиск живых лиц не выполняется
+  notes: Закрытый сайт по просьбе пользователя; семейные фото и частные документы не загружались
+input_materials:
+  - Сообщение Нади Роминой в пересказе пользователя
+  - Семейные сведения пользователя и разговор с отцом
+  - Уточнение о предполагаемой смерти Андрея в 1955 году
+prior_family_research:
+  researchers: [Надя Ромина]
+  notes: Надя записала родословную со слов матери; дерево и два упомянутых фото не приложены
+privacy:
+  exclude_current_contacts_and_addresses: true
+  redact_living_people_in_shared_report: true
+notes: Канонический SKILL.md проверен; версия 1.62.0 совпадает с текущей.

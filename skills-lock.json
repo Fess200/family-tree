@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "ex-ussr-kinship-research": {
+      "commit": "342065a309d2de4ecaa1bb3e9266a45de8ae3d02",
+      "computedHash": "37939042ce5df5c48461876f9afdcdfa1a196f956b7048b8d7fde22f426e8c75",
+      "skillPath": "SKILL.md",
+      "source": "DenisSergeevitch/ex-ussr-kinship-research",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
