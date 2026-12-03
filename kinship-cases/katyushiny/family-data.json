@@ -531,6 +531,16 @@
       "source_artifact_ids": "A-0019",
       "candidate_status": "reported",
       "branch": "self"
+    },
+    {
+      "person_id": "P-0054",
+      "preferred_label": "Рита (Маргарита) Катюшина / Кузина",
+      "names_as_written": "Маргарита Катюшина (теперь Кузина); Рита",
+      "living_status": "unknown",
+      "notes": "Сестра Андрея; пользователь уточнил бытовое имя «Рита». Связана с ранее записанной Маргаритой Катюшиной / Кузиной, а не создана как отдельное лицо.",
+      "source_artifact_ids": "A-0020",
+      "candidate_status": "reported",
+      "branch": "self"
     }
   ],
   "relationships": [
@@ -1205,6 +1215,18 @@
       "independence_groups": "FAMILY-USER",
       "status": "single-source",
       "rationale": "Пользователь сообщил, что Кира — дочь Маргариты."
+    },
+    {
+      "relationship_id": "R-0057",
+      "person_a_id": "P-0001",
+      "person_b_id": "P-0054",
+      "relationship_type": "sibling",
+      "biological_legal_household": "не установлено",
+      "claim_ids": "C-0062",
+      "supporting_artifact_ids": "A-0020",
+      "independence_groups": "FAMILY-USER",
+      "status": "single-source",
+      "rationale": "Сестра сообщена пользователем; Рита сопоставлена с ранее указанной Маргаритой."
     }
   ],
   "claims": [
@@ -1970,6 +1992,17 @@
       "status": "single-source",
       "rationale": "Прямая семейная информация от пользователя; документальная проверка не проводилась.",
       "next_action": "При необходимости подтвердить семейным документом."
+    },
+    {
+      "claim_id": "C-0062",
+      "claim_text": "У Андрея есть сестра Рита, то есть ранее указанная Маргарита Катюшина / Кузина.",
+      "subject_person_ids": "P-0001;P-0054",
+      "claim_type": "relationship",
+      "artifact_ids": "A-0020;A-0002",
+      "supporting_independence_groups": "FAMILY-USER",
+      "status": "single-source",
+      "rationale": "Пользователь уточнил, что сестра рядом с ним — Рита. Предварительно сопоставлена с уже указанной сестрой Маргаритой, без создания второго человека.",
+      "next_action": "Уточнить только если Рита и Маргарита — разные люди."
     }
   ],
   "sources": [
@@ -2276,6 +2309,21 @@
       "legibility": "clear",
       "status": "single-source",
       "related_claim_ids": "C-0061"
+    },
+    {
+      "artifact_id": "A-0020",
+      "captured_at": "2026-12-04",
+      "source_title": "Уточнение: рядом с Андреем сестра Рита",
+      "source_url_or_path": "Сообщение пользователя в текущем разговоре",
+      "source_type": "family-message",
+      "summary": "Пользователь указал, что рядом с ним Андрея должна быть сестра Рита. Предварительно это бытовое имя уже внесённой Маргариты Катюшиной / Кузиной.",
+      "provenance_level": "reported",
+      "directness": "direct",
+      "originality": "derivative",
+      "independence_group": "FAMILY-USER",
+      "legibility": "clear",
+      "status": "single-source",
+      "related_claim_ids": "C-0062"
     }
   ]
 }
