@@ -521,6 +521,16 @@
       "source_artifact_ids": "A-0018",
       "candidate_status": "reported",
       "branch": "paternal"
+    },
+    {
+      "person_id": "P-0053",
+      "preferred_label": "Кира Кузина",
+      "names_as_written": "Кира Кузина",
+      "living_status": "unknown",
+      "notes": "Дочь Маргариты Катюшиной (теперь Кузиной), по сообщению пользователя.",
+      "source_artifact_ids": "A-0019",
+      "candidate_status": "reported",
+      "branch": "self"
     }
   ],
   "relationships": [
@@ -1183,6 +1193,18 @@
       "independence_groups": "FAMILY-USER",
       "status": "single-source",
       "rationale": "Связь сообщена пользователем; пропущенное поколение не достроено."
+    },
+    {
+      "relationship_id": "R-0056",
+      "person_a_id": "P-0004",
+      "person_b_id": "P-0053",
+      "relationship_type": "parent",
+      "biological_legal_household": "не установлено",
+      "claim_ids": "C-0061",
+      "supporting_artifact_ids": "A-0019",
+      "independence_groups": "FAMILY-USER",
+      "status": "single-source",
+      "rationale": "Пользователь сообщил, что Кира — дочь Маргариты."
     }
   ],
   "claims": [
@@ -1937,6 +1959,17 @@
       "status": "single-source",
       "rationale": "Прямое семейное сообщение пользователя; промежуточный родитель в связи дед–внук не указан. Упоминание сына Матвея отнесено к младшему Алексею по ближайшему контексту.",
       "next_action": "Уточнить родителей Николая и младшего Алексея; не считать их братьями без уточнения."
+    },
+    {
+      "claim_id": "C-0061",
+      "claim_text": "Маргарита Катюшина / Кузина — мать — Кира Кузина",
+      "subject_person_ids": "P-0004;P-0053",
+      "claim_type": "relationship",
+      "artifact_ids": "A-0019",
+      "supporting_independence_groups": "FAMILY-USER",
+      "status": "single-source",
+      "rationale": "Прямая семейная информация от пользователя; документальная проверка не проводилась.",
+      "next_action": "При необходимости подтвердить семейным документом."
     }
   ],
   "sources": [
@@ -2228,6 +2261,21 @@
       "legibility": "clear",
       "status": "single-source",
       "related_claim_ids": "C-0058;C-0059;C-0060"
+    },
+    {
+      "artifact_id": "A-0019",
+      "captured_at": "2026-12-04",
+      "source_title": "Уточнение о дочери Маргариты",
+      "source_url_or_path": "Сообщение пользователя в текущем разговоре",
+      "source_type": "family-message",
+      "summary": "Пользователь уточнил: у Маргариты Катюшиной (теперь Кузиной) дочь Кира Кузина.",
+      "provenance_level": "reported",
+      "directness": "direct",
+      "originality": "derivative",
+      "independence_group": "FAMILY-USER",
+      "legibility": "clear",
+      "status": "single-source",
+      "related_claim_ids": "C-0061"
     }
   ]
 }
